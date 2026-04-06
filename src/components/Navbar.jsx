@@ -19,11 +19,11 @@ const navLinks = [
     label: 'Products',
     path: '/products',
     children: [
-      { label: 'Ultrasonic Cleaning Systems', path: '/products/ultrasonic-cleaning' },
-      { label: 'Surface Treatment Systems', path: '/products/surface-treatment' },
-      { label: 'Vacuum Coating (PVD/PECVD/DLC)', path: '/products/vacuum-coating' },
-      { label: 'Vacuum Furnaces', path: '/products/vacuum-furnaces' },
-      { label: 'Heat Treatment Systems', path: '/products/heat-treatment' },
+      { label: 'Ultrasonic Cleaning Systems', path: '/products/category/ultrasonic-cleaning' },
+      { label: 'Surface Treatment Systems', path: '/products/category/surface-treatment' },
+      { label: 'Vacuum Coating (PVD/PECVD/DLC)', path: '/products/category/vacuum-coating' },
+      { label: 'Vacuum Furnaces', path: '/products/category/vacuum-furnaces' },
+      { label: 'Heat Treatment Systems', path: '/products/category/heat-treatment' },
     ]
   },
   { label: 'Industries', path: '/industries' },

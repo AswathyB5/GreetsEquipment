@@ -61,17 +61,17 @@ export default function Novatec() {
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Ultrasonic Cleaners</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Standard and customized ultrasonic tanks for batch cleaning of industrial components.</p>
-              <Link to="/products/ultrasonic-cleaning" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/ultrasonic-cleaning" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Surface Treatment</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Advanced chemical treatment and phosphating lines for surface preparation.</p>
-              <Link to="/products/surface-treatment" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/surface-treatment" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Automated Lines</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Fully automated turnkey cleaning systems integrated with robotics for high volume production.</p>
-              <Link to="/products/automated-systems" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/all" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
           </div>
         </div>

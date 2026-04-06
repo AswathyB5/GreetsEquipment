@@ -61,17 +61,17 @@ export default function Huasheng() {
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>PVD Coating</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Multi-arc ion and magnetron sputtering PVD coaters for tools and decorative parts.</p>
-              <Link to="/products/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>DLC Technology</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Diamond-like carbon coating machines for high-wear resistance and low friction applications.</p>
-              <Link to="/products/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Optics Coating</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Precision multilayer optical coating equipment for lens, filters, and electronics.</p>
-              <Link to="/products/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/vacuum-coating" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
           </div>
         </div>

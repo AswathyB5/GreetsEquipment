@@ -36,7 +36,7 @@ export default function Dealerships() {
           <div className="breadcrumb">
             <a href="/">Home</a> / <span>Dealerships</span>
           </div>
-          <h1>Our International Dealerships</h1>
+          <h1 className="animate-fade-in-up">Our International Dealerships</h1>
         </div>
       </div>
 
@@ -50,50 +50,58 @@ export default function Dealerships() {
             </p>
           </div>
 
-          <div className="grid-cols-1" style={{ display: 'flex', flexDirection: 'column', gap: '48px' }}>
-            {brands.map((brand, index) => (
-              <div key={brand.id} className="card" style={{ display: 'grid', gridTemplateColumns: index % 2 === 0 ? '1fr 1.2fr' : '1.2fr 1fr', overflow: 'hidden' }}>
-                {index % 2 === 0 ? (
-                  <>
-                    <div style={{ height: '400px' }}>
-                      <img src={brand.image} alt={brand.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <div className="dealerships-list" style={{ display: 'flex', flexDirection: 'column', gap: '64px' }}>
+            {brands.map((brand, index) => {
+              const isEven = index % 2 === 0;
+              return (
+                <div 
+                  key={brand.id} 
+                  className="dealership-card card animate-fade-in-up" 
+                  style={{ 
+                    display: 'grid', 
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
+                    overflow: 'hidden',
+                    minHeight: '450px'
+                  }}
+                >
+                  <div 
+                    className="dealership-img-wrap" 
+                    style={{ 
+                      order: isEven ? 1 : 2,
+                      minHeight: '400px'
+                    }}
+                  >
+                    <img 
+                      src={brand.image} 
+                      alt={brand.name} 
+                      style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+                    />
+                  </div>
+                  <div 
+                    className="dealership-info" 
+                    style={{ 
+                      padding: '60px', 
+                      display: 'flex', 
+                      flexDirection: 'column', 
+                      justifyContent: 'center',
+                      order: isEven ? 2 : 1
+                    }}
+                  >
+                    <div className="badge badge-primary" style={{ marginBottom: '16px', alignSelf: 'flex-start' }}>{brand.origin}</div>
+                    <h3 style={{ fontSize: '2rem', marginBottom: '20px', lineHeight: '1.1' }}>{brand.name}</h3>
+                    <p style={{ fontSize: '1.05rem', color: 'var(--text-mid)', marginBottom: '24px' }}>{brand.description}</p>
+                    <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '32px' }}>
+                      {brand.tags.map(tag => (
+                        <span key={tag} className="badge" style={{ background: 'rgba(10, 61, 107, 0.05)', color: 'var(--primary)' }}>{tag}</span>
+                      ))}
                     </div>
-                    <div style={{ padding: '48px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                      <div className="badge badge-primary" style={{ marginBottom: '16px' }}>{brand.origin}</div>
-                      <h3 style={{ fontSize: '1.8rem', marginBottom: '16px' }}>{brand.name}</h3>
-                      <p style={{ marginBottom: '24px' }}>{brand.description}</p>
-                      <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '32px' }}>
-                        {brand.tags.map(tag => (
-                          <span key={tag} className="badge" style={{ background: '#f1f3f6', color: '#6b7c93' }}>{tag}</span>
-                        ))}
-                      </div>
-                      <Link to={`/dealerships/${brand.id}`} className="btn btn-primary" style={{ alignSelf: 'flex-start' }}>
-                        View Detailed Profile <FiArrowRight />
-                      </Link>
-                    </div>
-                  </>
-                ) : (
-                  <>
-                    <div style={{ padding: '48px', display: 'flex', flexDirection: 'column', justifyContent: 'center', order: 2 }}>
-                      <div className="badge badge-primary" style={{ marginBottom: '16px' }}>{brand.origin}</div>
-                      <h3 style={{ fontSize: '1.8rem', marginBottom: '16px' }}>{brand.name}</h3>
-                      <p style={{ marginBottom: '24px' }}>{brand.description}</p>
-                      <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '32px' }}>
-                        {brand.tags.map(tag => (
-                          <span key={tag} className="badge" style={{ background: '#f1f3f6', color: '#6b7c93' }}>{tag}</span>
-                        ))}
-                      </div>
-                      <Link to={`/dealerships/${brand.id}`} className="btn btn-primary" style={{ alignSelf: 'flex-start' }}>
-                        View Detailed Profile <FiArrowRight />
-                      </Link>
-                    </div>
-                    <div style={{ height: '400px', order: 1 }}>
-                      <img src={brand.image} alt={brand.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-                    </div>
-                  </>
-                )}
-              </div>
-            ))}
+                    <Link to={`/dealerships/${brand.id}`} className="btn btn-primary" style={{ alignSelf: 'flex-start' }}>
+                      View Detailed Profile <FiArrowRight />
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

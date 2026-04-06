@@ -16,6 +16,8 @@ import Quote from './pages/Quote';
 import Support from './pages/Support';
 import FAQ from './pages/FAQ';
 
+import ProductDetail from './pages/ProductDetail';
+
 function App() {
   return (
     <Routes>
@@ -31,7 +33,8 @@ function App() {
 
         {/* Products */}
         <Route path="products" element={<Products />} />
-        <Route path="products/:id" element={<Products />} />
+        <Route path="products/category/:id" element={<Products />} />
+        <Route path="products/:slug" element={<ProductDetail />} />
         
         {/* Main Nav */}
         <Route path="industries" element={<Industries />} />

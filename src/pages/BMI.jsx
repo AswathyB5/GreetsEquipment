@@ -61,17 +61,17 @@ export default function BMI() {
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Vacuum Furnaces</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Horizontal and vertical vacuum furnaces for hardening, tempering, and annealing.</p>
-              <Link to="/products/vacuum-furnaces" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/vacuum-furnaces" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Thermochemical Line</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Innovative solutions for vacuum nitriding, carburizing, and plasma treatment.</p>
-              <Link to="/products/heat-treatment" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/heat-treatment" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
             <div className="card" style={{ padding: '32px' }}>
               <h4 style={{ marginBottom: '16px' }}>Custom Systems</h4>
               <p style={{ fontSize: '0.9rem', marginBottom: '24px' }}>Turnkey installations tailored to specific high-precision aerospace and medical brazing.</p>
-              <Link to="/products/custom-systems" className="partner-link">View Details <FiChevronRight /></Link>
+              <Link to="/products/category/all" className="partner-link">View Details <FiChevronRight /></Link>
             </div>
           </div>
         </div>

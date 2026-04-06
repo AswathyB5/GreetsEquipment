@@ -49,7 +49,7 @@ export default function Support() {
           <div className="card" style={{ padding: '60px', background: 'var(--primary)', color: 'white' }}>
             <div className="grid-cols-2" style={{ alignItems: 'center', gap: '80px' }}>
               <div>
-                <h2>Emergency Technical Assistance?</h2>
+                <h2 style={{ color: 'white' }}>Emergency Technical Assistance?</h2>
                 <p style={{ marginBottom: '32px', color: 'rgba(255,255,255,0.8)' }}>
                   Our specialized service team is ready to respond to urgent breakdown calls and technical emergencies anywhere in India.
                 </p>
@@ -75,7 +75,7 @@ export default function Support() {
                 </div>
               </div>
               <div>
-                <img src="https://images.unsplash.com/photo-1590674899484-13da0d1b1f91?q=80&w=2670&auto=format&fit=crop" alt="Support" className="rounded-shadow" />
+                <img src="/assets/images/support.png" alt="Support" className="rounded-shadow" style={{ width: '100%', height: 'auto', objectFit: 'cover' }} />
               </div>
             </div>
           </div>
